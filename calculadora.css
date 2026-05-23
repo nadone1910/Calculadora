@@ -1,0 +1,93 @@
+/* FUNDO GERAL */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #111, #000);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* CONTAINER */
+.calculadora {
+    width: 340px;
+    padding: 20px;
+    border-radius: 24px;
+
+    background: rgba(20, 20, 20, 0.8);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* VISOR */
+#visor {
+    width: 313px;
+    height: 70px;
+    border: none;
+    border-radius: 14px;
+
+    background: #0f0f0f;
+    color: #fff;
+    font-size: 2rem;
+    text-align: right;
+    padding: 10px 15px;
+
+    margin-bottom: 15px;
+    box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+}
+
+/* GRID DOS BOTÕES */
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* BOTÕES */
+button {
+    height: 60px;
+    border: none;
+    border-radius: 16px;
+
+    font-size: 1.2rem;
+    color: white;
+
+    background: #1a1a1a;
+    cursor: pointer;
+
+    transition: 0.2s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* efeito hover */
+button:hover {
+    transform: translateY(-3px);
+    background: #2a2a2a;
+}
+
+/* efeito click */
+button:active {
+    transform: scale(0.95);
+}
+
+/* BOTÕES OPERADORES */
+.operador {
+    background: linear-gradient(270deg, #e6263f, #e60606, #e9052b);
+    background-size: 600% 600%;
+    animation: gradientMove 8s ease infinite;
+}
+
+/* botão igual (=) */
+button[style*="grid-column"] {
+    background: linear-gradient(90deg, #ff3b3b, #b80000);
+}
+
+/* animação gradiente */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}

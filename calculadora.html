@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculadora.css">
+    <script src="calculadora.js"></script>
+</head>
+<body>
+    
+<div class="calculadora"> <!-- Container principal da calculadora -->
+  
+  <!-- Visor da calculadora -->
+  <input type="text" id="visor" readonly> <!-- Campo de texto que mostra os números (apenas leitura) -->
+
+  <!-- Botões da calculadora -->
+  <div class="botoes"> <!-- Container que organiza todos os botões -->
+    
+    <!-- Linha 1 -->
+    <button onclick="limpar()">C</button> <!-- Botão para limpar o visor -->
+    <button onclick="apagar()">←</button> <!-- Botão para apagar o último caractere -->
+    <button onclick="adicionar('%')">%</button> <!-- Botão para inserir o símbolo de porcentagem -->
+    <button class="operador" onclick="adicionar('/')">/</button> <!-- Botão de divisão -->
+
+    <!-- Linha 2 -->
+    <button onclick="adicionar('7')">7</button> <!-- Botão do número 7 -->
+    <button onclick="adicionar('8')">8</button> <!-- Botão do número 8 -->
+    <button onclick="adicionar('9')">9</button> <!-- Botão do número 9 -->
+    <button class="operador" onclick="adicionar('*')">*</button> <!-- Botão de multiplicação -->
+
+    <!-- Linha 3 -->
+    <button onclick="adicionar('4')">4</button> <!-- Botão do número 4 -->
+    <button onclick="adicionar('5')">5</button> <!-- Botão do número 5 -->
+    <button onclick="adicionar('6')">6</button> <!-- Botão do número 6 -->
+    <button class="operador" onclick="adicionar('-')">-</button> <!-- Botão de subtração -->
+
+    <!-- Linha 4 -->
+    <button onclick="adicionar('1')">1</button> <!-- Botão do número 1 -->
+    <button onclick="adicionar('2')">2</button> <!-- Botão do número 2 -->
+    <button onclick="adicionar('3')">3</button> <!-- Botão do número 3 -->
+    <button class="operador" onclick="adicionar('+')">+</button> <!-- Botão de adição -->
+
+    <!-- Linha 5 -->
+    <button onclick="adicionar('0')">0</button> <!-- Botão do número 0 -->
+    <button onclick="adicionar('.')">.</button> <!-- Botão para inserir ponto -->
+    <button onclick="calcular()" class="operador" style="grid-column: span 2;">=</button> <!-- Botão de resultado (=), ocupa 2 colunas -->
+  
+  </div> <!-- Fim da div botoes -->
+</div> <!-- Fim da div calculadora -->
+
+</body>
+</html>
